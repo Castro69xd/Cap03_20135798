@@ -1,0 +1,28 @@
+﻿@page
+@model Cap03_20135798.Pages.ClientesModel
+
+<h1>Clientes</h1>
+
+<p>Visitante: @Model.NombreVisitante</p>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>#</th>
+            <th>Nombre</th>
+        </tr>
+    </thead>
+    <tbody>
+        @{
+            int i = 1;
+        }
+        @foreach (var cliente in Model.Clientes)
+        {
+            <tr>
+                <td>@i</td>
+                <td>@cliente</td>
+            </tr>
+            i++;
+        }
+    </tbody>
+</table>
